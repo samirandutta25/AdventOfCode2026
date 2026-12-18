@@ -12,11 +12,14 @@ A Java application for organizing and running Advent of Code solutions. It uses 
    mvn -version
    ```
 
-3. From the project root, create an input file for the day you want to run. For example:
+3. From the project root, create an input file for each day you want to run. Inputs use the `resources/days/<day>/input.txt` layout:
 
    ```text
    resources/days/0/input.txt
+   resources/days/1/input.txt
+   resources/days/2/input.txt
    ```
+   Day 0 can be used for a test program to test the setup
 
    Input files in `resources/` are excluded from Git, so your Advent of Code inputs will not be committed.
 
