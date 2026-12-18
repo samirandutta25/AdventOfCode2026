@@ -1,0 +1,31 @@
+package org.adventofcode.year2026.factory;
+
+import org.adventofcode.year2026.solution.Day00OneStar;
+import org.adventofcode.year2026.solution.Day01OneStar;
+import org.adventofcode.year2026.solution.Day01TwoStar;
+import org.adventofcode.year2026.solution.Day02OneStar;
+import org.adventofcode.year2026.solution.Day02TwoStar;
+import org.adventofcode.year2026.solution.ProblemLevel;
+import org.adventofcode.year2026.solution.Solution;
+
+public class SolutionFactory {
+
+    public static Solution<?, ?> create(int day, ProblemLevel level) {
+        if (day == 0 && level == ProblemLevel.ONE_STAR) {
+            return new Day00OneStar();
+        }
+        if (day == 1 && level == ProblemLevel.ONE_STAR) {
+            return new Day01OneStar();
+        }
+        if (day == 1 && level == ProblemLevel.TWO_STAR) {
+            return new Day01TwoStar();
+        }
+        if (day == 2 && level == ProblemLevel.ONE_STAR) {
+            return new Day02OneStar();
+        }
+        if (day == 2 && level == ProblemLevel.TWO_STAR) {
+            return new Day02TwoStar();
+        }
+        throw new IllegalArgumentException("Solution not Created for this Day now!");
+    }
+}
