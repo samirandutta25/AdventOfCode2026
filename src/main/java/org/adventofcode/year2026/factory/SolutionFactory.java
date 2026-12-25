@@ -5,6 +5,8 @@ import org.adventofcode.year2026.solution.Day01OneStar;
 import org.adventofcode.year2026.solution.Day01TwoStar;
 import org.adventofcode.year2026.solution.Day02OneStar;
 import org.adventofcode.year2026.solution.Day02TwoStar;
+import org.adventofcode.year2026.solution.Day03OneStar;
+import org.adventofcode.year2026.solution.Day03TwoStar;
 import org.adventofcode.year2026.solution.ProblemLevel;
 import org.adventofcode.year2026.solution.Solution;
 
@@ -25,6 +27,12 @@ public class SolutionFactory {
         }
         if (day == 2 && level == ProblemLevel.TWO_STAR) {
             return new Day02TwoStar();
+        }
+        if (day == 3 && level == ProblemLevel.ONE_STAR) {
+            return new Day03OneStar();
+        }
+        if (day == 3 && level == ProblemLevel.TWO_STAR) {
+            return new Day03TwoStar();
         }
         throw new IllegalArgumentException("Solution not Created for this Day now!");
     }
