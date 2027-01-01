@@ -71,7 +71,7 @@ public class Day04OneStar extends Solution<List<String>, Integer> {
         for (String s : input) {
             int val = minimumRepeat(s);
             sumOfElements += val;
-            System.out.println(val);
+            // System.out.println(val);
         }
         return sumOfElements;
     }
